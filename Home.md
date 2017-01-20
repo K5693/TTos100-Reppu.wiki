@@ -10,4 +10,4 @@ Tämä on harjoitustyön etusivu
 
 * Github: K5693, slack: k5693
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
