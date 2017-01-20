@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 # XXXX-palvelun vaatimusmäärittely
 
-![](https://goo.gl/images/hYWERz)
+![](https://openclipart.org/image/90px/svg_to_png/271169/tweeto.png)
 
 ### Tiedot
 
