@@ -1,2 +1,2 @@
-# Tervetuloa TTos100 Reppu wikiin!
+# Tervetuloa TTos100 Reppu repoon!
 ---
