@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointi työkalulle.
+Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointityökalulle.
 
 ### Palvelukuvaus
 
