@@ -19,11 +19,11 @@
 
 ## Johdatus
 
-Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointityökalulle.
+Tässä dokumentissa kuvaillaan vaatimusmäärittely pyörän säilytys palvelulle.
 
 ### Palvelukuvaus
 
- 
+Palvelu joka rakentuu tiloihin, joissa asiakas voi kuukausimaksua vastaan säilyttää polkupyöräänsä, liikenteen solmukohdissa kuten juna- ja linja-autoasemat. 
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -43,7 +43,13 @@ K5693
 
 Sidosryhmä | Muuta
 --- | ---
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
+[Asiakas](Asiakasprofiili) | Polkupyörän omistaja
+[Palvelun ylläpitäjä](yllapitaja)   |  Palvelun ylläpitäjä
+[Huoltomies](huolto)   |   Ulkopuolinen huoltomies
+[Omistaja](omistaja)   |   Rakennuksen omistaja
+[siivous](huoltoyhtio)   |   Rakennuksen huoltoyhtiön edustaja
+[vartioinliike](vartiointi)   |   Vartiointiliikkeen edustaja
+[rosmo](albert)   |   Albert von Nussu
 
 
 ## Sidosryhmäkuva (Stakeholder map)
