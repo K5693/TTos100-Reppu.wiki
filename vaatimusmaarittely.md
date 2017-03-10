@@ -44,12 +44,12 @@ K5693
 Sidosryhmä | Muuta
 --- | ---
 [Asiakas](Asiakasprofiili) | Polkupyörän omistaja
-[Palvelun ylläpitäjä](yllapitaja)   |  Palvelun ylläpitäjä
+[Ylläpitäjä](yllapitaja)   |  Palvelun ylläpitäjä
 [Huoltomies](huolto)   |   Ulkopuolinen huoltomies
 [Omistaja](omistaja)   |   Rakennuksen omistaja
-[siivous](huoltoyhtio)   |   Rakennuksen huoltoyhtiön edustaja
-[vartioinliike](vartiointi)   |   Vartiointiliikkeen edustaja
-[rosmo](albert)   |   Albert von Nussu
+[Siivous](huoltoyhtio)   |   Rakennuksen huoltoyhtiön edustaja
+[Vartiointi](vartiointi)   |   Vartiointiliikkeen edustaja
+[Rosmo](albert)   |   Albert von N
 
 
 ## Sidosryhmäkuva (Stakeholder map)
@@ -64,7 +64,10 @@ Sidosryhmä | Muuta
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-
+Tiloissa on lukittavat pyöränsäilytystilat ja asiakaskohtaiset lukittavat pyöräteline tai häkki. 
+Tiloissa on myös erikseen vuokrattavat pesutila ja huoltotila, jossa asiakas voi omilla työkaluillaan, 
+tai maksua vastaan lainatyökaluilla, huoltaa pyöränsä. Asiakas voi myös tilata huoltajan tekemään huollon pyörälle.
+Tiloissa tulee olla kameravalvonta. Asiakkaan pitää päästä sisään pin-koodilla 24/7. 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
