@@ -43,13 +43,13 @@ K5693
 
 Sidosryhmä | Muuta
 --- | ---
-[Asiakas](Asiakasprofiili) | Polkupyörän omistaja
-[Ylläpitäjä](yllapitaja)   |  Palvelun ylläpitäjä
-[Huoltomies](huolto)   |   Ulkopuolinen huoltomies
-[Omistaja](omistaja)   |   Rakennuksen omistaja
-[Siivous](huoltoyhtio)   |   Rakennuksen huoltoyhtiön edustaja
-[Vartiointi](vartiointi)   |   Vartiointiliikkeen edustaja
-[Rosmo](albert)   |   Albert von N
+[Asiakas](Asiakasprofiili1) | Polkupyörän omistaja
+[Ylläpitäjä](Asiakasprofiili2)   |  Palvelun ylläpitäjä
+[Huoltomies](Asiakasprofiili3)   |   Ulkopuolinen huoltomies
+[Omistaja](Asiakasprofiili4)   |   Rakennuksen omistaja
+[Siivous](Asiakasprofiili5)   |   Rakennuksen huoltoyhtiön edustaja
+[Vartiointi](Asiakasprofiili6)   |   Vartiointiliikkeen edustaja
+[Rosmo](Asiakasprofiili7)   |   Albert von N
 
 
 ## Sidosryhmäkuva (Stakeholder map)
