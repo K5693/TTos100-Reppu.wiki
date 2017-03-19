@@ -37,9 +37,13 @@ K5693
 
 Työmatkatkailijana haluan helpon pääsyn pyörälleni, jotta matkani olisi mahdollisimman sujuvaa.
 
+Työmatkailijana haluan pystyä tilaamaan huoltajan huoltamaan pyöräni, jotta pyöräni toimisi hyvin.
+
 Harrastajana haluan pystyä varaamaan huolto- ja pesutilan mobiilisti, jotta voin huoltaa pyöräni, kun se sitä tarvitsee.
 
 PerusKäyttäjänä haluan pystyä tarkistamaan vapaantilan, jotta voin käyttää pyörän säilytystä, kun sitä tarvitsen.
+
+Peruskäyttäjänä haluan pystyä maksamaan käyttämistäni palveluista mobiilisti, jotta palvelun käyttäminen olisi helpompaa. 
  
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
