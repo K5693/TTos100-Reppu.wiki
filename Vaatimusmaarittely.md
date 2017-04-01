@@ -75,8 +75,7 @@ Sidosryhmä | Muuta
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Kaikilla pitää olla pääsy näkemään oma arviointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty.
- | Pääsyn hallinta | Ylläpito | 
+| GENREQ001 | Kaikilla pitää olla pääsy näkemään oma arviointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty. | Pääsyn hallinta | Ylläpito | 
 | GENREQ002 | Dokumentin eri versiot pitää pysyä tallessa opinnäytetyön teon ajan | Dokumentin hallinta | Ylläpito | 
 | GENREQ003 | Järjestelmän tulee käyttää JAMK:n ulkoasua | Ulkonäkö | Ohjelmoija | 
 | GENREQ004 | Arviointiin pitää sisällyttää mahdollisuus vapaaseen tekstipalautteeseen | Mikä osa-alue | Kuka vastaa | 
