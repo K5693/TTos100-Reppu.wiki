@@ -59,6 +59,7 @@ Sidosryhmä | Muuta
 [Opinnäytetyöryhmä](Asiakasprofiili6)   |   Opinnäytetyöryhmä
 [Vertaisarvioija](Asiakasprofiili7)   |   Opiskelija arvioija
 
+
 [Takaisin ylös](#vaatimusmäärittely)
 
 
@@ -80,6 +81,8 @@ Sidosryhmä | Muuta
 
 ![]()
 
+[Takaisin ylös](#vaatimusmäärittely)
+
 
 ## Palveluun liittyvät yleiset toiminnalliset vaatimukset
 
@@ -95,6 +98,7 @@ Sidosryhmä | Muuta
 | GENREQ008 | Vaatimus? | Mikä osa-alue | Kuka vastaa |  
 | GENREQ009 | Arviointiin pitää sisällyttää mahdollisuus vapaaseen tekstipalautteeseen | Mikä osa-alue | Kuka vastaa | 
 | GENREQ010 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+
 [Takaisin ylös](#vaatimusmäärittely)
 
 
