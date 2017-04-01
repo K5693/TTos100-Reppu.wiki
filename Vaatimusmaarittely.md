@@ -35,6 +35,13 @@ K5693
 
 ## Asiakastarina
 
+KV:na haluan tarkastaa ja hyväksyä aiheen sähköisenä.
+ 
+Opiskelijana haluan pystyä näkemään eri versiot päättötyöstä sekä niihin kirjatut kommentit.
+
+Ohjaajana haluan nähdä eri versiot päättötyöstä ja kommentoida niitä sekä todeta työn etenemisen.
+
+Toimeksiantajan haluan pystyä kommentoimaan ja arvioimaan päättötyötä.
 
  
 
@@ -65,14 +72,14 @@ Sidosryhmä | Muuta
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-Kaikilla pitää olla pääsy näkemään oma arvointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Kaikilla pitää olla pääsy näkemään oma arviointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty.
+ | Pääsyn hallinta | Ylläpito | 
+| GENREQ002 | Dokumentin eri versiot pitää pysyä tallessa opinnäytetyön teon ajan | Dokumentin hallinta | Ylläpito | 
+| GENREQ003 | Järjestelmän tulee käyttää JAMK:n ulkoasua | Ulkonäkö | Ohjelmoija | 
+| GENREQ004 | Arviointiin pitää sisällyttää mahdollisuus vapaaseen tekstipalautteeseen | Mikä osa-alue | Kuka vastaa | 
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
@@ -87,12 +94,12 @@ Kaikilla pitää olla pääsy näkemään oma arvointi ja opinnäytetyön viimei
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Järjestelmä lähettää yksilöidyn linkin opinnäytetyöstä ja arviointityökalusta, jokaiselle arvioijalle.
- | Toiminnallinen | Ylläpito | 
-| REQ002 | Vaatimus? | Toiminnallinen | Ylläpito | 
-| REQ003 | Vaatimus? | Toiminnallinen | Ylläpito | 
-| REQ004 | Vaatimus? | Toiminnallinen | Ylläpito | 
-| REQ005 | Vaatimus? | Toiminnallinen | Ylläpito | 
+| REQ001 | Järjestelmä lähettää tiedon koulutusvastaavalle, kun opiskelija lataa aihe-ehdotuksensa järjestelmään | Ylläpito | 
+| REQ002 | Järjestelmä lähettää yksilöidyn linkin opinnäytetyöstä ja arviointityökalusta, jokaiselle arvioijalle.
+ | Toiminnallinen | Toiminnallinen | Ylläpito | 
+| REQ003 | Järjestelmä lähettää tiedon koulutusvastaavan valitsemille ohjaajille | Toiminnallinen | Ylläpito | 
+| REQ004 | Työkalu laskee painotetun keskiarvon annetuista arvioista | Toiminnallinen | Ylläpito | 
+| REQ005 | Järjestelmä tallentaa annetut arviot opinnäytetyöhön | Toiminnallinen | Ylläpito | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -103,17 +110,17 @@ Kaikilla pitää olla pääsy näkemään oma arvointi ja opinnäytetyön viimei
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | DBa | 
-| REQ00x | Vaatimus? | Suorituskyky | DBa | 
-| REQ00x | Vaatimus? | Suorituskyky | DBa | 
+| REQ006 | Järjestelmä tulee olla käytettävissä 24/7 | Suorituskyky | DBa | 
+| REQ007 | Vaatimus? | Suorituskyky | DBa | 
+| REQ008 | Vaatimus? | Suorituskyky | DBa | 
 
 
 ### Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Tietoturva | CIO | 
-| REQ002 | Vaatimus? | Tietoturva | CIO | 
+| REQ009 | Ainoastaan ohjaajat voivat nähdä kaikkien antamat arviot | Tietoturva | CIO | 
+| REQ010 | Palveluun kirjautuminen ainoastaan JAMK-tunnuksilla | Tietoturva | CIO | 
 
 
 ## Palvelu MockUp-prototyyppi
