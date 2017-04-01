@@ -11,7 +11,7 @@
 * [Yleiset toiminnalliset vaatimukset](#yleiset-toiminalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
 * [Palvelu MockUp](#palvelu-mockup)
-* [Tärkeimmät ominaisuudet](#tärkeimmät ominaisuudet)
+* [Tärkeimmät ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet)
 * [Julkaisun suunnitelma](#julkaisun-suunnitelma)
 * [Testaus ja laadunvarmistus](#testaus-ja-laadinvarmistus)
 * [Lähteet](#lähteet)
