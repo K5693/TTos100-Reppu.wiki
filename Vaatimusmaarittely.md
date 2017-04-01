@@ -19,11 +19,11 @@
 
 ## Johdatus
 
-Tässä dokumentissa kuvaillaan vaatimusmäärittely pyörän säilytys palvelulle.
+Tässä dokumentissa kuvaillaan vaatimusmäärittely opinnäytetyön tarkistustyökalulle.
 
 ### Palvelukuvaus
 
-Palvelu joka rakentuu tiloihin, joissa asiakas voi kuukausimaksua vastaan säilyttää polkupyöräänsä, liikenteen solmukohdissa kuten juna- ja linja-autoasemat. 
+Palvelu sisältää JAMK:n opiskelijoiden opinnäytetöihin liittyvät tiedot ja tiedostot, aihe-ehdotuksesta aina opinnäytetyöryhmän lausuntoon asti.
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -35,15 +35,7 @@ K5693
 
 ## Asiakastarina
 
-Työmatkatkailijana haluan helpon pääsyn pyörälleni, jotta matkani olisi mahdollisimman sujuvaa.
 
-Työmatkailijana haluan pystyä tilaamaan huoltajan huoltamaan pyöräni, jotta pyöräni toimisi hyvin.
-
-Harrastajana haluan pystyä varaamaan huolto- ja pesutilan mobiilisti, jotta voin huoltaa pyöräni, kun se sitä tarvitsee.
-
-PerusKäyttäjänä haluan pystyä tarkistamaan vapaantilan, jotta voin käyttää pyörän säilytystä, kun sitä tarvitsen.
-
-Peruskäyttäjänä haluan pystyä maksamaan käyttämistäni palveluista mobiilisti, jotta palvelun käyttäminen olisi helpompaa. 
  
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
@@ -52,13 +44,13 @@ Peruskäyttäjänä haluan pystyä maksamaan käyttämistäni palveluista mobiil
 
 Sidosryhmä | Muuta
 --- | ---
-[Asiakas](Asiakasprofiili1) | Polkupyörän omistaja
-[Ylläpitäjä](Asiakasprofiili2)   |  Palvelun ylläpitäjä
-[Huoltomies](Asiakasprofiili3)   |   Ulkopuolinen huoltomies
-[Omistaja](Asiakasprofiili4)   |   Rakennuksen omistaja
-[Siivous](Asiakasprofiili5)   |   Rakennuksen huoltoyhtiön edustaja
-[Vartiointi](Asiakasprofiili6)   |   Vartiointiliikkeen edustaja
-[Rosmo](Asiakasprofiili7)   |   Albert von N
+[Opiskelija](Asiakasprofiili1) | Päättötyön tekijä
+[Ohjaaja1](Asiakasprofiili2)   |  Päättötyön ohjaaja 1
+[Ohjaaja2](Asiakasprofiili3)   |   Päättötyön ohjaaja 2
+[Toimeksiantaja](Asiakasprofiili4)   |   Päättötyön tilaaja
+[Koulutusvastaava](Asiakasprofiili5)   |   Koulutusvastaava
+[Opinnäytetyöryhmä](Asiakasprofiili6)   |   Opinnäytetyöryhmä
+[Vertaisarvioija](Asiakasprofiili7)   |   Opiskelija arvioija
 
 
 ## Sidosryhmäkuva (Stakeholder map)
@@ -73,10 +65,7 @@ Sidosryhmä | Muuta
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-Tiloissa on lukittavat pyöränsäilytystilat ja asiakaskohtaiset lukittavat pyöräteline tai häkki. 
-Tiloissa on myös erikseen vuokrattavat pesutila ja huoltotila, jossa asiakas voi omilla työkaluillaan, 
-tai maksua vastaan lainatyökaluilla, huoltaa pyöränsä. Asiakas voi myös tilata huoltajan tekemään huollon pyörälle.
-Tiloissa tulee olla kameravalvonta. Asiakkaan pitää päästä sisään pin-koodilla 24/7. 
+Kaikilla pitää olla pääsy näkemään oma arvointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -96,14 +85,14 @@ Tiloissa tulee olla kameravalvonta. Asiakkaan pitää päästä sisään pin-koo
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Järjestelmä lähettää yksilöidyn linkin opinnäytetyöstä ja arviointityökalusta, jokaiselle arvioijalle.
+ | Toiminnallinen | Ylläpito | 
+| REQ002 | Vaatimus? | Toiminnallinen | Ylläpito | 
+| REQ003 | Vaatimus? | Toiminnallinen | Ylläpito | 
+| REQ004 | Vaatimus? | Toiminnallinen | Ylläpito | 
+| REQ005 | Vaatimus? | Toiminnallinen | Ylläpito | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -114,17 +103,17 @@ Tiloissa tulee olla kameravalvonta. Asiakkaan pitää päästä sisään pin-koo
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Vaatimus? | Suorituskyky | DBa | 
+| REQ00x | Vaatimus? | Suorituskyky | DBa | 
+| REQ00x | Vaatimus? | Suorituskyky | DBa | 
 
 
 ### Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ002 | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ001 | Vaatimus? | Tietoturva | CIO | 
+| REQ002 | Vaatimus? | Tietoturva | CIO | 
 
 
 ## Palvelu MockUp-prototyyppi
