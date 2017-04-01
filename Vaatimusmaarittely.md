@@ -3,19 +3,18 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](#Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Asiakastarina](#asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-ja-profiilikuvaukset)
+* [Sidosryhmäkuva](#sidosryhmäkuva)
+* [Asiakaspolku](#asiaskaspolku)
+* [Yleinen käyttötapaus](#yleinen-käyttötapaus)
+* [Yleiset toiminnalliset vaatimukset](#yleiset-toiminalliset-vaatimukset)
+* [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
+* [Palvelu MockUp](#palvelu-mockup)
+* [Tärkeimmät ominaisuudet](#tärkeimmät ominaisuudet)
+* [Julkaisun suunnitelma](#julkaisun-suunnitelma)
+* [Testaus ja laadunvarmistus](#testaus-ja-laadinvarmistus)
+* [Lähteet](#lähteet)
 
 ## Johdatus
 
@@ -33,6 +32,8 @@ JAMK-IT TTOS100-kurssi
 
 K5693
 
+[Takaisin ylös](#vaatimusmäärittely)
+
 ## Asiakastarina
 
 KV:na haluan tarkastaa ja hyväksyä aiheen sähköisenä.
@@ -43,11 +44,10 @@ Ohjaajana haluan nähdä eri versiot päättötyöstä ja kommentoida niitä sek
 
 Toimeksiantajan haluan pystyä kommentoimaan ja arvioimaan päättötyötä.
 
- 
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+[Takaisin ylös](#vaatimusmäärittely) 
 
-
+## Sidosryhmät ja profiilikuvaukset
 
 Sidosryhmä | Muuta
 --- | ---
@@ -59,74 +59,86 @@ Sidosryhmä | Muuta
 [Opinnäytetyöryhmä](Asiakasprofiili6)   |   Opinnäytetyöryhmä
 [Vertaisarvioija](Asiakasprofiili7)   |   Opiskelija arvioija
 
-
-## Sidosryhmäkuva (Stakeholder map)
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+[Takaisin ylös](#vaatimusmäärittely)
 
 
-## Asiakaspolku (Customer Journey)
+## Sidosryhmäkuva 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+¡[]()
 
-
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Kaikilla pitää olla pääsy näkemään oma arviointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty. | Pääsyn hallinta | Ylläpito | 
-| GENREQ002 | Dokumentin eri versiot pitää pysyä tallessa opinnäytetyön teon ajan | Dokumentin hallinta | Ylläpito | 
-| GENREQ003 | Järjestelmän tulee käyttää JAMK:n ulkoasua | Ulkonäkö | Ohjelmoija | 
-| GENREQ004 | Arviointiin pitää sisällyttää mahdollisuus vapaaseen tekstipalautteeseen | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+[Takaisin ylös](#vaatimusmäärittely)
 
 
+## Asiakaspolku
 
-## Yleiset käyttötapaukset (General Use Cases)
+¡[]()
+
+[Takaisin ylös](#vaatimusmäärittely)
 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+## Yleiset käyttötapaukset
+
+![]()
 
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+## Palveluun liittyvät yleiset toiminnalliset vaatimukset
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Järjestelmä lähettää tiedon koulutusvastaavalle, kun opiskelija lataa aihe-ehdotuksensa järjestelmään. | Toiminnallinen | Ylläpito | 
-| REQ002 | Järjestelmä lähettää yksilöidyn linkin opinnäytetyöstä ja arviointityökalusta, jokaiselle arvioijalle. | Toiminnallinen | Ylläpito | 
-| REQ003 | Järjestelmä lähettää tiedon koulutusvastaavan valitsemille ohjaajille | Toiminnallinen | Ylläpito | 
-| REQ004 | Työkalu laskee painotetun keskiarvon annetuista arvioista | Toiminnallinen | Ylläpito | 
-| REQ005 | Järjestelmä tallentaa annetut arviot opinnäytetyöhön | Toiminnallinen | Ylläpito | 
+| GENREQ001 | Järjestelmä lähettää tiedon koulutusvastaavalle, kun opiskelija lataa aihe-ehdotuksensa järjestelmään. | Toiminnallinen | Ylläpito | 
+| GENREQ002 | Järjestelmä lähettää yksilöidyn linkin opinnäytetyöstä ja arviointityökalusta, jokaiselle arvioijalle. | Toiminnallinen | Ylläpito | 
+| GENREQ003 | Järjestelmä lähettää tiedon koulutusvastaavan valitsemille ohjaajille | Toiminnallinen | Ylläpito | 
+| GENREQ004 | Työkalu laskee painotetun keskiarvon annetuista arvioista | Toiminnallinen | Ylläpito | 
+| GENREQ005 | Järjestelmä tallentaa annetut arviot opinnäytetyöhön | Toiminnallinen | Ylläpito | 
+| GENREQ006 | Kaikilla pitää olla pääsy näkemään oma arviointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty. | Pääsyn hallinta | Ylläpito | 
+| GENREQ007 | Dokumentin eri versiot pitää pysyä tallessa opinnäytetyön teon ajan | Dokumentin hallinta | Ylläpito | 
+| GENREQ008 | Vaatimus? | Mikä osa-alue | Kuka vastaa |  
+| GENREQ009 | Arviointiin pitää sisällyttää mahdollisuus vapaaseen tekstipalautteeseen | Mikä osa-alue | Kuka vastaa | 
+| GENREQ010 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+[Takaisin ylös](#vaatimusmäärittely)
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| NONREQ001 | Järjestelmän tulee käyttää JAMK:n ulkoasua | Ulkonäkö | Toimeksiantaja |  
+| NONREQ002 | Vaatimus? | Suorituskyky | DBa | 
+| NONREQ003 | Vaatimus? | Suorituskyky | DBa | 
+| NONREQ004 | Vaatimus? | Suorituskyky | DBa | 
+| NONREQ005 | Vaatimus? | Suorituskyky | DBa |
+ 
+[Takaisin ylös](#vaatimusmäärittely)
 
 
-### Suorituskyky? (Performance)
+### Suorituskyky?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ006 | Järjestelmä tulee olla käytettävissä 24/7 | Suorituskyky | DBa | 
-| REQ007 | Vaatimus? | Suorituskyky | DBa | 
-| REQ008 | Vaatimus? | Suorituskyky | DBa | 
+| PERFREQ001 | Järjestelmä tulee olla käytettävissä 24/7 | Suorituskyky | DBa | 
+| PREFREQ002 | Vaatimus? | Suorituskyky | DBa | 
+
+
+[Takaisin ylös](#vaatimusmäärittely)
 
 
 ### Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ009 | Ainoastaan ohjaajat voivat nähdä kaikkien antamat arviot | Tietoturva | CIO | 
-| REQ010 | Palveluun kirjautuminen ainoastaan JAMK-tunnuksilla | Tietoturva | CIO | 
+| SECREQ001 | Ainoastaan ohjaajat voivat nähdä kaikkien antamat arviot | Tietoturva | CIO | 
+| SECREQ002 | Palveluun kirjautuminen ainoastaan JAMK-tunnuksilla | Tietoturva | CIO | 
+
+[Takaisin ylös](#vaatimusmäärittely)
 
 
 ## Palvelu MockUp-prototyyppi
 
 
+[Takaisin ylös](#vaatimusmäärittely)
 
 
-## Tärkeimmät tunnistetut ominaisuudet (Features)
+## Tärkeimmät tunnistetut ominaisuudet
 
 
 | Ominaisuus | Prioriteetti | Muuta |
@@ -135,6 +147,7 @@ Sidosryhmä | Muuta
 | [Ominaisuus 2](Ominaisuus2) | | |
 | [Ominaisuus 3](Ominaisuus3) | | |
 
+[Takaisin ylös](#vaatimusmäärittely)
 
 *Lähteet*
 
