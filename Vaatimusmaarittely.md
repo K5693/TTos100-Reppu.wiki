@@ -94,7 +94,7 @@ Sidosryhmä | Muuta
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Järjestelmä lähettää tiedon koulutusvastaavalle, kun opiskelija lataa aihe-ehdotuksensa järjestelmään | Toiminnallinen | Ylläpito | 
+| REQ001 | Järjestelmä lähettää tiedon koulutusvastaavalle, kun opiskelija lataa aihe-ehdotuksensa järjestelmään. | Toiminnallinen | Ylläpito | 
 | REQ002 | Järjestelmä lähettää yksilöidyn linkin opinnäytetyöstä ja arviointityökalusta, jokaiselle arvioijalle.
  | Toiminnallinen | Ylläpito | 
 | REQ003 | Järjestelmä lähettää tiedon koulutusvastaavan valitsemille ohjaajille | Toiminnallinen | Ylläpito | 
