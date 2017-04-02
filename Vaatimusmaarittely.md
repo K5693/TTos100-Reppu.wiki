@@ -107,7 +107,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 [*Takaisin ylös*](#vaatimusmäärittely)
   
   
-## Palveluun liittyvät ei-toiminnalliset vaatimukset
+## Yleiset ei-toiminnalliset vaatimukset
   
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
