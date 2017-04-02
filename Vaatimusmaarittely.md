@@ -105,7 +105,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 [*Takaisin ylös*](#vaatimusmäärittely)
 
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -118,7 +118,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 [*Takaisin ylös*](#vaatimusmäärittely)
 
 
-### Suorituskyky?
+### Suorituskyky
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -128,7 +128,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 
 [*Takaisin ylös*](#vaatimusmäärittely)
 
-### Tietoturva?
+### Tietoturva
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
