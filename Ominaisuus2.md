@@ -7,7 +7,7 @@
 
 Järjestelmään tulee pystyä lisäämään dokumentteja.
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+### Tärkeimmät ominaisuusten liittyvät käyttötapaukset
 
 Seuraavaa käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai pohjana sille.
 
