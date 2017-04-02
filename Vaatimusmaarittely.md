@@ -71,8 +71,9 @@ Sidosryhmä | Muuta
 
 
 ## Asiakaspolku
+Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 
-¡[]()
+¡[](https://www.lucidchart.com/publicSegments/view/d289dc5f-e9ac-4bbf-a4cb-922d9303087d/image.png)
 
 [Takaisin ylös](#vaatimusmäärittely)
 
