@@ -45,7 +45,7 @@ Opiskelijana haluan pystyä näkemään eri versiot päättötyöstä sekä niih
 
 Ohjaajana haluan nähdä eri versiot päättötyöstä ja kommentoida niitä sekä todeta työn etenemisen.
 
-Toimeksiantajan haluan pystyä kommentoimaan ja arvioimaan päättötyötä.
+Toimeksiantajana haluan pystyä kommentoimaan ja arvioimaan päättötyötä.
   
 [Takaisin ylös](#vaatimusmäärittely) 
   
