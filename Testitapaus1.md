@@ -16,13 +16,11 @@ Tarkistetaan, että aihe-ehdotuksen jättäminen onnistuu.
 
 Testi on suunniteltu UseCase1 pohjalta.
 
-### Alkutilanne (Pre-state): 
+### Alkutilanne: 
   
 Opiskelijan tunnistus pitää olla valmiina ja toiminnassa.
 
-### Testiaskeleet (Test Steps)
-
-Askel ja odotettu tulos
+### Testiaskeleet:
 
  1. Kirjaudutaan JAMK opiskelijatunnuksella järjestelmään. Kirjautuminen oikeilla tunnuksilla onnistuu.
  2. Ladataan PDF-dokumentti järjestelmään. Tiedoston lataus onnistuu.
@@ -33,11 +31,11 @@ Askel ja odotettu tulos
 
  Huomio 1. Pakolliset tietokentät tulee olla pakotettuja.
 
-### Testin lopputilanne (End-State)
+### Testin lopputilanne
 
 Järjestelmä palaa kirjautumisen jälkeiseen ikkunaan ja näyttää aihe-ehdotuksen ladatuksi.
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin tulos:
 
 * PASS: 
 * FAIL: 
