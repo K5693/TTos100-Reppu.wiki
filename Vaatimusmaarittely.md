@@ -49,25 +49,25 @@ Toimeksiantajan haluan pystyä kommentoimaan ja arvioimaan päättötyötä.
 
 ## Sidosryhmät ja profiilikuvaukset
 
-Sidosryhmä | Muuta
---- | ---
-[Opiskelija](Asiakasprofiili1) | Päättötyön tekijä
-[Ohjaaja1](Asiakasprofiili2)   |  Päättötyön ohjaaja 1
-[Ohjaaja2](Asiakasprofiili3)   |   Päättötyön ohjaaja 2
-[Toimeksiantaja](Asiakasprofiili4)   |   Päättötyön tilaaja
-[Koulutusvastaava](Asiakasprofiili5)   |   Koulutusvastaava
-[Opinnäytetyöryhmä](Asiakasprofiili6)   |   Opinnäytetyöryhmä
-[Vertaisarvioija](Asiakasprofiili7)   |   Opiskelija arvioija
+| Sidosryhmä | Muuta |
+|:-:|:-:|
+[Opiskelija](Asiakasprofiili1) | Päättötyön tekijä |
+[Ohjaaja1](Asiakasprofiili2)   |  Päättötyön ohjaaja 1 |
+[Ohjaaja2](Asiakasprofiili3)   |   Päättötyön ohjaaja 2 |
+[Toimeksiantaja](Asiakasprofiili4)   |   Päättötyön tilaaja |
+[Koulutusvastaava](Asiakasprofiili5)   |   Koulutusvastaava |
+[Opinnäytetyöryhmä](Asiakasprofiili6)   |   Opinnäytetyöryhmä |
+[Vertaisarvioija](Asiakasprofiili7)   |   Opiskelija arvioija |
 
 
-[Takaisin ylös](#vaatimusmäärittely)
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 
 ## Sidosryhmäkuva 
 
 ![](https://www.lucidchart.com/publicSegments/view/d25d129d-fc23-46c3-9e8b-80131360623a/image.png)
 
-[Takaisin ylös](#vaatimusmäärittely)
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 
 ## Asiakaspolku
@@ -75,17 +75,16 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 
 ![](https://www.lucidchart.com/publicSegments/view/55022f96-b286-4680-9d07-6720b35ee811/image.png)
 
-[Takaisin ylös](#vaatimusmäärittely)
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 
 ## Yleiset käyttötapaukset
+ 
+[Aihe-ehdotuksen jättäminen](UseCase1)
+[](UseCase2) 
 
-| UseCase | Muuta |
-|:-:|:-:|
-| [Aihe-ehdotuksen jättäminen](UseCase1) |  | 
-| [](UseCase2) |  |  
 
-[Takaisin ylös](#vaatimusmäärittely)
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 
 ## Palveluun liittyvät yleiset toiminnalliset vaatimukset
@@ -103,7 +102,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | GENREQ009 | Arviointiin pitää sisällyttää mahdollisuus vapaaseen tekstipalautteeseen | Toiminnallinen | Ylläpito | 
 | GENREQ010 | Järjestelmä lähettää yhteenvedon ohjaajille, kun kaikki osapuolet ovat suorittaneet arvioinnin. | Toiminnallinen | Ylläpito | 
 
-[Takaisin ylös](#vaatimusmäärittely)
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -116,7 +115,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | NONREQ004 | Vaatimus? | Ei-toiminnallinen | Ylläpito | 
 | NONREQ005 | Vaatimus? | Ei-toiminnallinen | Ylläpito |
  
-[Takaisin ylös](#vaatimusmäärittely)
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 
 ### Suorituskyky?
@@ -127,8 +126,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | PREFREQ002 | Järjestelmän tulee pystyä käsittelemään monia yhtäaikaisia kirjautumisia | Suorituskyky | DBa | 
 
 
-[Takaisin ylös](#vaatimusmäärittely)
-
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 ### Tietoturva?
 
@@ -137,14 +135,15 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | SECREQ001 | Ainoastaan ohjaajat voivat nähdä kaikkien antamat arviot | Tietoturva | CIO | 
 | SECREQ002 | Palveluun kirjautuminen ainoastaan JAMK-tunnuksilla | Tietoturva | CIO | 
 
-[Takaisin ylös](#vaatimusmäärittely)
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 
 ## MockUp-prototyyppi
 
 [Arviointityökalu prototyyppi FluidUI](https://www.fluidui.com/editor/live/livePreview/cF9OVGNLTGlwcnQ5M3QyTjZyNDNJcnI4VlRMdVRua2J0ZA==)
 
-[Takaisin ylös](#vaatimusmäärittely)
+
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet
@@ -156,15 +155,11 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | [Ominaisuus 2](Ominaisuus2) | | |
 | [Ominaisuus 3](Ominaisuus3) | | |
 
-[Takaisin ylös](#vaatimusmäärittely)
+[*Takaisin ylös*](#vaatimusmäärittely)
 
 *Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+| Id0 | Wikipedia | Vaatimusmäärittely | https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely | 
 
