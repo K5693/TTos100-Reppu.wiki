@@ -170,7 +170,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | [TCID0002](Testitapaus2) | [GENREQ001](#yleiset-toiminnalliset-vaatimukset) |
 | [TCID0003](Testitapaus3) | [GENREQ007](#yleiset-toiminnalliset-vaatimukset) |
 | [TCID0004](Testitapaus4) | [GENREQ008](#yleiset-toiminnalliset-vaatimukset) |
-| [TCID0005](Testitapaus5) | [UseCase2](UseCase2) |
+| [TCID0005](Testitapaus5) | [UseCase2](UseCase2), [NONREQ003](#yleiset-ei-toiminnalliset-vaatimukset) |
   
   
 *Lähteet*
