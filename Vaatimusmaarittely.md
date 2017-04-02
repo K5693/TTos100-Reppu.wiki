@@ -162,11 +162,11 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
   
 | TestitapausID | Perustuu |
 | :-: | :-: |
-| TCID0001 | UseCase1 |
-| TCID0002 | UseCase2 |
-| TCID0003 |  |
-| TCID0004 |  |
-| TCID0005 |  |
+| [TCID0001](Testitapaus1) | [UseCase1](UseCase1) |
+| [TCID0002](Testitapaus2) | [GENREQ001](#yleiset-toiminalliset-vaatimukset) |
+| [TCID0003](Testitapaus3) |  |
+| [TCID0004](Testitapaus4) |  |
+| [TCID0005](Testitapaus5) | [UseCase2](UseCase2) |
   
   
 *Lähteet*
