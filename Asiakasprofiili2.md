@@ -7,4 +7,4 @@
 
 ## Ryhmät
 
-Arvioijat
+Arvioijat, Kommentoijat
