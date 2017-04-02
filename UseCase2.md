@@ -44,9 +44,9 @@ Toimeksiantajan arviointi opinnäytetyöstä.
 Toimeksiantajan arvio on tallennettu ja se on otettu huomioon kokonaisarvosanan laskennassa. Kertakirjautumislinkki on käytetty ja sillä ei voida enää kirjautua järjestelmään.
 
 ### Muut vaatimukset 
-V1  Kirjautumislinkin varmennus ei saa kestää yli 5sek.	
-V2  Kirjautumislinkin tulee vanheta 5 arkipäivän sisällä.
-V3  Samaa kirjautumislinkkiä ei voi käyttää useammin kuin kerran.
+V1  Kirjautumislinkin varmennus ei saa kestää yli 5sek.  
+V2  Kirjautumislinkin tulee vanheta 5 arkipäivän sisällä.  
+V3  Samaa kirjautumislinkkiä ei voi käyttää useammin kuin kerran.  
 
 ### Käyttötiheys
 
