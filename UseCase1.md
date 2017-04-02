@@ -5,7 +5,7 @@ Opiskelija jättää aihe-ehdotuksen hyväksyttäväksi ja aloittaa opinnäytety
 
 ## Kuva
 
-![](https://www.lucidchart.com/documents/view/d8e5e18a-8b72-47e8-8398-f86a2d50da8f)
+![](https://www.lucidchart.com/publicSegments/view/1f6437ae-0620-49fb-bc8e-8a4d6f44e01b/image.png)
 
 
 
