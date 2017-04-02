@@ -65,7 +65,7 @@ Sidosryhmä | Muuta
 
 ## Sidosryhmäkuva 
 
-¡[]()
+![](https://www.lucidchart.com/publicSegments/view/d25d129d-fc23-46c3-9e8b-80131360623a/image.png)
 
 [Takaisin ylös](#vaatimusmäärittely)
 
