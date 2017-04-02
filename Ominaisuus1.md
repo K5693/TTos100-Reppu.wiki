@@ -15,7 +15,7 @@ Tätä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä t
 
 ### Mahdolliset käyttäjätarinat
 
--
+
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -28,11 +28,11 @@ Tätä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä t
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
--
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
--
+
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
