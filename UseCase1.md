@@ -10,7 +10,7 @@ Opiskelija jättää aihe-ehdotuksen hyväksyttäväksi ja aloittaa opinnäytety
 
 
 
-###Laatija	K5693
+### Laatija	K5693
 
   * Päiväys / Versio	2.4.2017 v1.0
   * Prosessi	Opinnäytetyöprosessi
