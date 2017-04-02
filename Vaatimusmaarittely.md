@@ -89,7 +89,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 [*Takaisin ylös*](#vaatimusmäärittely)
   
   
-## Palveluun liittyvät yleiset toiminnalliset vaatimukset
+## Yleiset toiminnalliset vaatimukset
   
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
