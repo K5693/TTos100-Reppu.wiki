@@ -14,7 +14,7 @@ Tarkistetaan, että järjestelmä lähettää viestin uudesta aihe-ehdotuksesta 
 
 ### Lähde testille
 
-Testi on suunniteltu vaatimuksen GENREQ001 pohjalta.
+Testi on suunniteltu vaatimuksen [GENREQ001](https://github.com/K5693/TTos100-Reppu/wiki/Vaatimusmaarittely#yleiset-toiminnalliset-vaatimukset) pohjalta.
 
 ### Alkutilanne: 
   
