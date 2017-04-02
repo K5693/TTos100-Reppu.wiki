@@ -96,11 +96,11 @@ Sidosryhmä | Muuta
 | GENREQ003 | Järjestelmä lähettää tiedon koulutusvastaavan valitsemille ohjaajille | Toiminnallinen | Ylläpito | 
 | GENREQ004 | Työkalu laskee painotetun keskiarvon annetuista arvioista | Toiminnallinen | Ylläpito | 
 | GENREQ005 | Järjestelmä tallentaa annetut arviot opinnäytetyöhön | Toiminnallinen | Ylläpito | 
-| GENREQ006 | Kaikilla pitää olla pääsy näkemään oma arviointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty. | Pääsyn hallinta | Ylläpito | 
-| GENREQ007 | Dokumentin eri versiot pitää pysyä tallessa opinnäytetyön teon ajan | Dokumentin hallinta | Ylläpito | 
-| GENREQ008 | Vaatimus? | Mikä osa-alue | Kuka vastaa |  
-| GENREQ009 | Arviointiin pitää sisällyttää mahdollisuus vapaaseen tekstipalautteeseen | Mikä osa-alue | Kuka vastaa | 
-| GENREQ010 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ006 | Kaikilla pitää olla pääsy näkemään oma arviointi ja opinnäytetyön viimeisin versio, kun arviointi päätös on tehty. | Toiminnallinen | Ylläpito | 
+| GENREQ007 | Dokumentin eri versiot pitää pysyä tallessa opinnäytetyön teon ajan | Toiminnallinen | Ylläpito | 
+| GENREQ008 | Oppilastietojen haku ei saa kestää yli 10 sekuntia | Toiminnallinen | Ylläpito |  
+| GENREQ009 | Arviointiin pitää sisällyttää mahdollisuus vapaaseen tekstipalautteeseen | Toiminnallinen | Ylläpito | 
+| GENREQ010 | Järjestelmä lähettää yhteenvedon ohjaajille, kun kaikki osapuolet ovat suorittaneet arvioinnin. | Toiminnallinen | Ylläpito | 
 
 [Takaisin ylös](#vaatimusmäärittely)
 
@@ -109,11 +109,11 @@ Sidosryhmä | Muuta
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| NONREQ001 | Järjestelmän tulee käyttää JAMK:n ulkoasua | Ulkonäkö | Toimeksiantaja |  
-| NONREQ002 | Vaatimus? | Suorituskyky | DBa | 
-| NONREQ003 | Vaatimus? | Suorituskyky | DBa | 
-| NONREQ004 | Vaatimus? | Suorituskyky | DBa | 
-| NONREQ005 | Vaatimus? | Suorituskyky | DBa |
+| NONREQ001 | Järjestelmän tulee käyttää JAMK:n ulkoasua | Ei-toiminnallinen | Ylläpito |  
+| NONREQ002 | Postinumeron tarkistus ei saa kestää yli 3 sekuntia | Ei-toiminnallinen | Ylläpito | 
+| NONREQ003 | Vaatimus? | Ei-toiminnallinen | Ylläpito | 
+| NONREQ004 | Vaatimus? | Ei-toiminnallinen | Ylläpito | 
+| NONREQ005 | Vaatimus? | Ei-toiminnallinen | Ylläpito |
  
 [Takaisin ylös](#vaatimusmäärittely)
 
@@ -123,7 +123,7 @@ Sidosryhmä | Muuta
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | PERFREQ001 | Järjestelmä tulee olla käytettävissä 24/7 | Suorituskyky | DBa | 
-| PREFREQ002 | Vaatimus? | Suorituskyky | DBa | 
+| PREFREQ002 | Järjestelmän tulee pystyä käsittelemään monia yhtäaikaisia kirjautumisia | Suorituskyky | DBa | 
 
 
 [Takaisin ylös](#vaatimusmäärittely)
