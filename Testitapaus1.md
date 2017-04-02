@@ -14,7 +14,7 @@ Tarkistetaan, että aihe-ehdotuksen jättäminen onnistuu.
 
 ### Lähde testille
 
-Testi on suunniteltu [UseCase1](UseCase1) pohjalta.
+Testi on suunniteltu käyttötapauksen [UseCase1](UseCase1) pohjalta.
 
 ### Alkutilanne: 
   
