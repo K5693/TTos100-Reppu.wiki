@@ -4,3 +4,7 @@
 
   * Vastaa koulutusalansa asioista.
   * Hyväksyy aihe-ehdotukset
+
+## Ryhmät
+
+Hyväksyjät
