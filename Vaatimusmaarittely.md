@@ -141,9 +141,7 @@ Sidosryhmä | Muuta
 
 ## MockUp-prototyyppi
 
-|   |   |
-|:-:|:-:|
-| [Arviointityökalu prototyyppi FluidUI](https://www.fluidui.com/editor/live/livePreview/cF9OVGNLTGlwcnQ5M3QyTjZyNDNJcnI4VlRMdVRua2J0ZA==) | |
+[Arviointityökalu prototyyppi FluidUI](https://www.fluidui.com/editor/live/livePreview/cF9OVGNLTGlwcnQ5M3QyTjZyNDNJcnI4VlRMdVRua2J0ZA==)
 
 [Takaisin ylös](#vaatimusmäärittely)
 
