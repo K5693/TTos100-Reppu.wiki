@@ -5,7 +5,7 @@ Opiskelija jättää aihe-ehdotuksen hyväksyttäväksi ja aloittaa opinnäytety
 
 ## Kuva
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+![](https://www.lucidchart.com/documents/view/d8e5e18a-8b72-47e8-8398-f86a2d50da8f)
 
 
 
