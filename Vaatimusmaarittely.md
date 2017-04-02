@@ -162,9 +162,9 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 [*Takaisin ylös*](#vaatimusmäärittely)
   
   
-## Julkaisun 
+## Julkaisun suunnitelma
   
-![](https://www.lucidchart.com/publicSegments/view/cf963cd8-de42-4309-bd55-d93dd3e80ecb/image.png)
+![](https://www.lucidchart.com/publicSegments/view/4238715c-de15-4780-a688-6616babd45cd/image.png)
   
 [*Takaisin ylös*](#vaatimusmäärittely)
   
