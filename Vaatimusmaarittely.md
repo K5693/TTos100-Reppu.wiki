@@ -141,6 +141,7 @@ Sidosryhmä | Muuta
 
 ## Palvelu MockUp-prototyyppi
 
+[Prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9OVGNLTGlwcnQ5M3QyTjZyNDNJcnI4VlRMdVRua2J0ZA==)
 
 [Takaisin ylös](#vaatimusmäärittely)
 
