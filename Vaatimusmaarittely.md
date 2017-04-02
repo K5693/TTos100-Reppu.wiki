@@ -8,7 +8,7 @@
 * [Sidosryhmäkuva](#sidosryhmäkuva)
 * [Asiakaspolku](#asiaskaspolku)
 * [Yleiset käyttötapaukset](#yleiset-käyttötapaukset)
-* [Yleiset toiminnalliset vaatimukset](#yleiset-toiminalliset-vaatimukset)
+* [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
 * [Suorityskykyvaatimukset](#suorituskykyvaatimukset)
 * [Tietoturvavaatimukset](#tietoturvavaatimukset)
@@ -163,7 +163,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | TestitapausID | Perustuu |
 | :-: | :-: |
 | [TCID0001](Testitapaus1) | [UseCase1](UseCase1) |
-| [TCID0002](Testitapaus2) | [GENREQ001](#yleiset-toiminalliset-vaatimukset) |
+| [TCID0002](Testitapaus2) | [GENREQ001](#yleiset-toiminnalliset-vaatimukset) |
 | [TCID0003](Testitapaus3) |  |
 | [TCID0004](Testitapaus4) |  |
 | [TCID0005](Testitapaus5) | [UseCase2](UseCase2) |
