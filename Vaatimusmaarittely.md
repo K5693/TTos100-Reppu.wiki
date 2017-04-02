@@ -162,6 +162,13 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 [*Takaisin ylös*](#vaatimusmäärittely)
   
   
+## Julkaisun 
+  
+![](https://www.lucidchart.com/publicSegments/view/cf963cd8-de42-4309-bd55-d93dd3e80ecb/image.png)
+  
+[*Takaisin ylös*](#vaatimusmäärittely)
+  
+  
 ## Testitapaukset
   
 | TestitapausID | Perustuu |
