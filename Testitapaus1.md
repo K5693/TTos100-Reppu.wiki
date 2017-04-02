@@ -31,7 +31,7 @@ Opiskelijan tunnistus pitää olla valmiina ja toiminnassa.
   
 ### Huomioitava testin aikana
 
- Huomio 1. Pakolliset tietokentät tulee olla pakotettuja.
+ *Huomio*. Pakolliset tietokentät tulee olla pakotettuja.
 
 ### Testin lopputilanne
 
