@@ -14,7 +14,7 @@ Tarkistetaan, että versionhallinta toimii ja dokumentit pysyvät tallessa.
 
 ### Lähde testille
 
-Testi on suunniteltu [GENREQ007](https://github.com/K5693/TTos100-Reppu/wiki/Vaatimusmaarittely#yleiset-toiminnalliset-vaatimukset) pohjalta.
+Testi on suunniteltu vaatimuksen [GENREQ007](https://github.com/K5693/TTos100-Reppu/wiki/Vaatimusmaarittely#yleiset-toiminnalliset-vaatimukset) pohjalta.
 
 ### Alkutilanne: 
   
