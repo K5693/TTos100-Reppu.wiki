@@ -7,9 +7,9 @@
 
 Oppilaat ja JAMK:n työntekijät kirjautuvat järjestelmään JAMK:n tunnuksilla.
 
-### Tärkeimmät ominaisuuten liittyvät käyttötapaukset (Use Cases)
+### Tärkeimmät ominaisuuten liittyvät käyttötapaukset
 
-Tätä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Seuraavaa käyttötapausta voidaan tarvittaessa käyttää hyväksyntätestinä tai pohjana sille.
 
 * [UseCase1](UseCase1)
 
@@ -39,6 +39,8 @@ Tätä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä t
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus1](Testitapaus1)  | UseCase1  |  |
+| [Testitapaus3](Testitapaus3) | GENREQ007 |  |
+| [Testitapaus4](Testitapaus4) | GENREQ008 |  |
 
 
 
