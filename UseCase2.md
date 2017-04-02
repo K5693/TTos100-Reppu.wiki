@@ -1,68 +1,58 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. *Käyttäjätietojen muutos*
+## TOIMEKSIANTAJAN ARVIOINTI
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Yleiskuvaus	
+Toimeksiantajan arviointi opinnäytetyöstä.
 
 ## Kuva
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+![](https://github.com/K5693/TTos100-Reppu/blob/master/UseCaseToimeksiantaja.png)
 
 
 
 
-###Laatija	Kirjataan laatijan nimi.
+### Laatija	K5693
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * Päiväys / Versio	2.4.2017 v1.0
+  * Prosessi	Opinnäytetyön arviointi prosessi
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Toimeksiantaja	Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Opinnäytetyö on merkitty järjestelmään tilaan valmis arvioitavaksi. Järjestelmä on lähettänyt kertakirjautumislinkin 
+    toimeksiantajan sähköpostiin.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 1	Toimeksiantaja klikkaa saamaansa linkkiä ja siirtyy palvelun sivulle.
+  * 2	Järjestelmä autentikoi linkissä olevat tunnistetiedot ja ohjaa toimeksiantajan oikealle sivustolle. (P1)
+  * 3	Toimeksiantaja saa mahdollisuuden lukea viimeisimmän version järjestelmässä olevasta opinnäytetyöstä. 
+  * 4	Toimeksiantaja arvioi opinnäytetyön JAMK kriteeristön mukaisesti ja antaa sanallisen palautteen. (P2)
+  * 5	Järjestelmä tallentaa toimeksiantajan arvioinnin ja palautteen sekä laskee painotetun keskiarvon, joka otetaan osaksi 
+        kokonaisarvosanaa.
 
 ### Poikkeukset
  
-   * P1	
-
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
+   * P1	Jos linkki vanhentunut tai käytetty, järjestelmä ilmoittaa asiasta toimeksiantajalle.
+   * P2	Jos sanallinen palaute puuttuu, arvioita ei tallenneta ja siitä annetaan ilmoitus toimeksiantajalle täyttää 
+        sanallinen palaute, jonka jälkeen arvio tallenetaan. 
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Toimeksiantajan arvio on tallennettu ja se on otettu huomioon kokonaisarvosanan laskennassa. Kertakirjautumislinkki on käytetty ja sillä ei voida enää kirjautua järjestelmään.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Muut vaatimukset 
+V1  Kirjautumislinkin varmennus ei saa kestää yli 5sek.	
+V2  Kirjautumislinkin tulee vanheta 5 arkipäivän sisällä.
+V3  Samaa kirjautumislinkkiä ei voi käyttää useammin kuin kerran.
 
-Esim. Muutoksia tehdään n.100/päivässä
+### Käyttötiheys
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+Opinnäyte töitä käsitellään n.200/kuukaudessa.
 
-
+### Muuta	
 
 # Lähde
 
