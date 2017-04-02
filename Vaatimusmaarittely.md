@@ -156,8 +156,8 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Kirjautuminen](Ominaisuus1) | Korkea | Tehtävä ensimmäiseksi |
-| [Ominaisuus 2](Ominaisuus2) | | |
-| [Ominaisuus 3](Ominaisuus3) | | |
+| [Tiedostojen lisääminen](Ominaisuus2) | Korkea | |
+| [Kertakirjautuminen](Ominaisuus3) | Matala | Viimeiseinä |
   
 [*Takaisin ylös*](#vaatimusmäärittely)
   
