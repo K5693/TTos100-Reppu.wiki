@@ -10,7 +10,7 @@
 * [Yleiset käyttötapaukset](#yleiset-käyttötapaukset)
 * [Yleiset toiminnalliset vaatimukset](#yleiset-toiminalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
-* [Palvelu MockUp](#palvelu-mockup)
+* [MockUp -prototyyppi](#mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet)
 * [Julkaisun suunnitelma](#julkaisun-suunnitelma)
 * [Testaus ja laadunvarmistus](#testaus-ja-laadinvarmistus)
@@ -139,7 +139,7 @@ Sidosryhmä | Muuta
 [Takaisin ylös](#vaatimusmäärittely)
 
 
-## Palvelu MockUp-prototyyppi
+## MockUp-prototyyppi
 
 [Prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9OVGNLTGlwcnQ5M3QyTjZyNDNJcnI4VlRMdVRua2J0ZA==)
 
