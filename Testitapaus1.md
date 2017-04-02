@@ -22,7 +22,7 @@ Opiskelijan tunnistus pitää olla valmiina ja toiminnassa.
 
 ### Testiaskeleet:
   
-| Askel | | Odotettu tulos |
+| Askel | Toiminta | Odotettu tulos |
 |:-:|:-:|:-:|
 | 1. | Kirjaudutaan JAMK opiskelijatunnuksella järjestelmään. | Kirjautuminen oikeilla tunnuksilla onnistuu. |
 | 2. | Ladataan PDF-dokumentti järjestelmään. | Tiedoston lataus onnistuu. |
