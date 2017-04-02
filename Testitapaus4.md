@@ -14,7 +14,7 @@ Tarkistetaan, että oppilaan tietojen haku ei kestä yli 10 sekuntia.
 
 ### Lähde testille
 
-Testi on suunniteltu [GENREQ008](https://github.com/K5693/TTos100-Reppu/wiki/Vaatimusmaarittely#yleiset-toiminnalliset-vaatimukset) pohjalta.
+Testi on suunniteltu vaatimuksen [GENREQ008](https://github.com/K5693/TTos100-Reppu/wiki/Vaatimusmaarittely#yleiset-toiminnalliset-vaatimukset) pohjalta.
 
 ### Alkutilanne: 
   
