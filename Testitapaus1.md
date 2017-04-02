@@ -14,7 +14,7 @@ Tarkistetaan, että aihe-ehdotuksen jättäminen onnistuu.
 
 ### Lähde testille
 
-Testi on suunniteltu UseCAse1 pohjalta.
+Testi on suunniteltu UseCase1 pohjalta.
 
 ### Alkutilanne (Pre-state): 
   
