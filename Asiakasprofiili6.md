@@ -4,3 +4,7 @@
 
   * Käsittelee kaikki opinnäytetyöt.
   * Annettujen arvioinnin ja ohjaajien kommenttien kuulemisen jälkeen vahvistaa opinnäytetyöstä annettavan numeron.
+
+## Ryhmät
+
+Arvioijat
