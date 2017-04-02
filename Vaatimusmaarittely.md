@@ -82,9 +82,11 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
   
   
 ## Yleiset käyttötapaukset
-  
-[Aihe-ehdotuksen jättäminen](UseCase1)  
-[Toimeksiantajan arviointi](UseCase2) 
+
+| Käyttötapaus | Selite |
+|:-:|:-:|  
+| [UseCase1](UseCase1) | Aihe-ehdotuksen jättäminen |
+| [UseCase2](UseCase2) | Toimeksiantajan arviointi |
   
 [*Takaisin ylös*](#vaatimusmäärittely)
   
