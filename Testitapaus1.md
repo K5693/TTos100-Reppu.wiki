@@ -21,11 +21,13 @@ Testi on suunniteltu [UseCase1](UseCase1) pohjalta.
 Opiskelijan tunnistus pitää olla valmiina ja toiminnassa.
 
 ### Testiaskeleet:
-
- 1. Kirjaudutaan JAMK opiskelijatunnuksella järjestelmään. Kirjautuminen oikeilla tunnuksilla onnistuu.
- 2. Ladataan PDF-dokumentti järjestelmään. Tiedoston lataus onnistuu.
- 3. Kirjataan toimeksiantajan tiedot järjestelmään. Pakollisten tietokenttien täyttö onnistuu ja on pakotettu.
- 4. Painetaan tallenna. Tiedot ja tiedosto tallentuu ja niihin jäävät oikeat aikaleimat.
+  
+| Askel | | Odotettu tulos |
+|:-:|:-:|:-:|
+| 1. | Kirjaudutaan JAMK opiskelijatunnuksella järjestelmään. | Kirjautuminen oikeilla tunnuksilla onnistuu. |
+| 2. | Ladataan PDF-dokumentti järjestelmään. | Tiedoston lataus onnistuu. |
+| 3. | Kirjataan toimeksiantajan tiedot järjestelmään. | Pakollisten tietokenttien täyttö onnistuu ja on pakotettu. |
+| 4. | Painetaan tallenna. | Tiedot ja tiedosto tallentuu ja niihin jäävät oikeat aikaleimat. |
   
 ### Huomioitava testin aikana
 
