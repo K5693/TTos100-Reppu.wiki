@@ -18,7 +18,7 @@
 
 ## Johdatus
 
-Tässä dokumentissa kuvaillaan vaatimusmäärittely opinnäytetyön tarkistustyökalulle.
+Tässä dokumentissa kuvaillaan vaatimusmäärittely opinnäytetyön arviointityökalulle.
 
 ### Palvelukuvaus
 
