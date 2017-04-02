@@ -1,7 +1,7 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. *Käyttäjätietojen muutos*
+## AIHE-EHDOTUKSEN JÄTTÄMINEN
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Yleiskuvaus	
+Opiskelija jättää aihe-ehdotuksen hyväksyttäväksi ja aloittaa opinnäytetyöprosessin.
 
 ## Kuva
 
@@ -10,59 +10,48 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	K5693
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * Päiväys / Versio	2.4.2017 v1.0
+  * Prosessi	Opinnäytetyöprosessi
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Opiskelija	        Luku- ja kirjoitusoikeudet
+  * rooli 2	Koulutusvastaava	Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot	
-
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+ 	
+  * Opiskelija on kirjautunut järjestelmään omalla opiskelijatunnuksillaan. Järjestelmä on hakenut oppilaan tiedot 
+    opiskelijarekisteristä.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 1	Opiskelija syöttää ja tallentaa aihe-ehdotuksensa järjestelmään.
+  * 2   Opiskelija syöttää toimeksiantajan tiedot järjestelmään.
+  * 3	Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus) (P1).
+  * 4	Järjestelmä tallentaa toimeksiantajan tiedot tietokantaan ja ilmoittaa käyttäjälle tietojen 
+        tallennuksen onnistumisesta.
+  * 5	Järjestelmä ilmoittaa opiskelijatunnuksen takaa löytyvälle koulutusvastaavalle uudesta aihe-ehdotuksesta.
 
 ### Poikkeukset
  
-   * P1	
-
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
+   * P1  Järjestelmä ilmoittaa käyttäjälle, jos postinumero on väärin.
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Aihe-ehdotus ja siihen liittyvät tiedot ovat tallennettu tietokantaan. Oikealle koulutusvastaavalle on lähtenyt ilmoitus järjestelmään jätetystä aihe-ehdotuksesta.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Muut vaatimukset
 
-Esim. Muutoksia tehdään n.100/päivässä
+V1 Opiskelijatietojen haku opiskelijarekisteristä ei saa kestää yli 10sek.
+V2 Postinumeron tarkistus ei saa kestää yli 3sek.
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+### Käyttötiheys
 
+Aihe-ehdotuksia tehdään n.200/kk.
 
+### Muuta
 
 # Lähde
 
