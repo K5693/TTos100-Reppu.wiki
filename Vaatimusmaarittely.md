@@ -81,7 +81,7 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 ## Yleiset käyttötapaukset
  
 [Aihe-ehdotuksen jättäminen](UseCase1)
-[](UseCase2) 
+[Toimeksiantajan arviointi](UseCase2) 
 
 
 [*Takaisin ylös*](#vaatimusmäärittely)
@@ -111,12 +111,12 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 |:-:|:-:|:-:|:-:|
 | NONREQ001 | Järjestelmän tulee käyttää JAMK:n ulkoasua | Ei-toiminnallinen | Ylläpito |  
 | NONREQ002 | Postinumeron tarkistus ei saa kestää yli 3 sekuntia | Ei-toiminnallinen | Ylläpito | 
-| NONREQ003 | Vaatimus? | Ei-toiminnallinen | Ylläpito | 
-| NONREQ004 | Vaatimus? | Ei-toiminnallinen | Ylläpito | 
-| NONREQ005 | Vaatimus? | Ei-toiminnallinen | Ylläpito |
+| NONREQ003 | Kirjautumislinkin varmennus ei saa kestää yli 5sek. | Ei-toiminnallinen | Ylläpito | 
+| NONREQ004 | Kirjautumislinkin tulee vanheta 5 arkipäivän sisällä. | Ei-toiminnallinen | Ylläpito | 
+| NONREQ005 | Samaa kirjautumislinkkiä ei voi käyttää useammin kuin kerran. | Ei-toiminnallinen | Ylläpito |
  
 [*Takaisin ylös*](#vaatimusmäärittely)
-
+ 
 
 ### Suorituskyky
 
