@@ -15,7 +15,7 @@
 * [MockUp -prototyyppi](#mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet)
 * [Julkaisun suunnitelma](#julkaisun-suunnitelma)
-* [Testaus ja laadunvarmistus](#testaus-ja-laadinvarmistus)
+* [Testitapaukset](#testitapaukset)
 * [Lähteet](#lähteet)
 
 ## Johdatus
@@ -156,6 +156,17 @@ Asiakaspolku opinnäytetyön etenemisestä Oppilaan silmin.
 | [Ominaisuus 3](Ominaisuus3) | | |
   
 [*Takaisin ylös*](#vaatimusmäärittely)
+  
+  
+## Testitapaukset
+  
+| TestitapausID | Perustuu |
+| :-: | :-: |
+| TCID0001 | UseCase1 |
+| TCID0002 | UseCase2 |
+| TCID0003 |  |
+| TCID0004 |  |
+| TCID0005 |  |
   
   
 *Lähteet*
