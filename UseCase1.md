@@ -5,7 +5,7 @@ Opiskelija jättää aihe-ehdotuksen hyväksyttäväksi ja aloittaa opinnäytety
 
 ## Kuva
 
-![](github.com/K5693/TTos100-Reppu/UseCaseAiheEhdotus.png)
+![](https://github.com/K5693/TTos100-Reppu/blob/master/UseCaseAiheEhdotus.png)
 
 
 
