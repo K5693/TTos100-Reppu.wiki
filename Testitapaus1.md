@@ -14,7 +14,7 @@ Tarkistetaan, että aihe-ehdotuksen jättäminen onnistuu.
 
 ### Lähde testille
 
-Testi on suunniteltu UseCase1 pohjalta.
+Testi on suunniteltu [UseCase1](UseCase1) pohjalta.
 
 ### Alkutilanne: 
   
@@ -37,5 +37,5 @@ Järjestelmä palaa kirjautumisen jälkeiseen ikkunaan ja näyttää aihe-ehdotu
 
 ### Testin tulos:
 
-* PASS: 
-* FAIL: 
+* PASS: Tiedosto ja tiedot tallentuvat oikein sekä pakolliset tietokentät olivat pakotettuja.
+* FAIL: Tiedosto tai tiedot eivät tallentuneet tai pakolliset tietokentät eivät olleet pakotettuja.
