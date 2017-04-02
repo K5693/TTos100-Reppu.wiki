@@ -7,7 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-ja-profiilikuvaukset)
 * [Sidosryhmäkuva](#sidosryhmäkuva)
 * [Asiakaspolku](#asiaskaspolku)
-* [Yleinen käyttötapaus](#yleinen-käyttötapaus)
+* [Yleiset käyttötapaukset](#yleiset-käyttötapaukset)
 * [Yleiset toiminnalliset vaatimukset](#yleiset-toiminalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
 * [Palvelu MockUp](#palvelu-mockup)
@@ -79,11 +79,9 @@ Sidosryhmä | Muuta
 
 ## Yleiset käyttötapaukset
 
-![]()
-
 | UseCase | Muuta |
 |:-:|:-:|
-| [](UseCase1) |  | 
+| [Aihe-ehdotuksen jättäminen](UseCase1) |  | 
 | [](UseCase2) |  |  
 
 [Takaisin ylös](#vaatimusmäärittely)
